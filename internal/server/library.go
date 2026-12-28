@@ -13,9 +13,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/potakhov/pixel-radio-server/internal/library"
-	"github.com/potakhov/pixel-radio-server/internal/playlist"
-	"github.com/potakhov/pixel-radio-server/internal/radio"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/playlist"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/radio"
 )
 
 // The library pages: everything the radio can play, by artist and album, with every song, so the page

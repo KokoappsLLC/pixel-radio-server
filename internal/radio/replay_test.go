@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // PickProbs must be the lottery Next draws from: it sums to 1, never gives a drawn track zero, and matches

@@ -10,8 +10,8 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	"github.com/potakhov/pixel-radio-server/internal/library"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // Track describes one test track. Its ID is "t" and its index, two digits ("t00", "t01", …).

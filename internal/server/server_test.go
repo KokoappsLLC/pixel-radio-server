@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/potakhov/pixel-radio-server/internal/config"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/config"
 )
 
 func TestHealthz(t *testing.T) {

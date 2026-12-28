@@ -6,7 +6,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/potakhov/pixel-radio-server/internal/config"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/config"
 )
 
 func proxied(t *testing.T, proxies string) *Server {

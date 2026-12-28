@@ -1,4 +1,4 @@
-module github.com/potakhov/pixel-radio-server
+module github.com/KokoappsLLC/pixel-radio-server
 
 go 1.26.0
 

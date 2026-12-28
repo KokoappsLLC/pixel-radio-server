@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/radio"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/radio"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // stats: GET /api/me/stats, the Account page's "Your listening": the last week and month, and suggested artists.

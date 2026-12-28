@@ -15,11 +15,11 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/potakhov/pixel-radio-server/internal/auth"
-	"github.com/potakhov/pixel-radio-server/internal/config"
-	"github.com/potakhov/pixel-radio-server/internal/library/libtest"
-	"github.com/potakhov/pixel-radio-server/internal/radio"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/auth"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/config"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library/libtest"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/radio"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 func writeImage(t *testing.T, path string, w, h int, asPNG bool) {

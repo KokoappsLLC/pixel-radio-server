@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/radio"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/radio"
 )
 
 // replaySlots bounds concurrent replays: each one rebuilds a station's state once per judged pick.

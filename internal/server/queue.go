@@ -4,8 +4,8 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/potakhov/pixel-radio-server/internal/playlist"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/playlist"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // The queue: on-demand play, an album or a song without making a station or a playlist. It is a

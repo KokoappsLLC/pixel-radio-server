@@ -13,8 +13,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/library"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // Structure and cooldowns. The tunable weights are Params (params.go).

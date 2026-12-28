@@ -15,7 +15,7 @@ It runs as two containers next to your music: the **server** (Go, SQLite and the
 You need Docker (amd64 or arm64) and a music folder with MP3, AAC/M4A, FLAC, Ogg Vorbis or Opus files.
 
 ```bash
-git clone https://github.com/potakhov/pixel-radio-server && cd pixel-radio-server
+git clone https://github.com/KokoappsLLC/pixel-radio-server && cd pixel-radio-server
 cp deploy/.env.example deploy/.env      # set MUSIC_DIR, and PUID/PGID to the user that should own the data
 docker compose -f deploy/compose.yaml up -d
 docker logs pixel-radio                 # shows the setup code for the first account

@@ -7,8 +7,8 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/potakhov/pixel-radio-server/internal/library"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // Stats is the Account page's "Your listening": the last week and the last month, and a few artists missing from

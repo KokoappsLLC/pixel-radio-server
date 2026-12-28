@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/library"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // f16bits encodes a float32 as IEEE half (normal range only, which is all the test needs).

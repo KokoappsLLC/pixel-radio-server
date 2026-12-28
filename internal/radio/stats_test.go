@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/library"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 func TestStats(t *testing.T) {

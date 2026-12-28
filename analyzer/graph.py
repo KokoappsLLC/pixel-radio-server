@@ -36,7 +36,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 UA = "pixel-radio/0.2 ( {} )".format(
-    os.environ.get("MUSICBRAINZ_CONTACT", "").strip() or "https://github.com/potakhov/pixel-radio-server")
+    os.environ.get("MUSICBRAINZ_CONTACT", "").strip() or "https://github.com/KokoappsLLC/pixel-radio-server")
 LB_ALGO = "session_based_days_7500_session_300_contribution_5_threshold_10_limit_100_filter_True_skip_30"
 SIMILAR_MAX_AGE = 30 * 86400
 INFO_MAX_AGE = 30 * 86400

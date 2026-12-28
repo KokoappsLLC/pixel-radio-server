@@ -20,8 +20,8 @@ import (
 	"golang.org/x/image/draw"
 	_ "golang.org/x/image/webp" // decode artist art saved as webp
 
-	"github.com/potakhov/pixel-radio-server/internal/library"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // Artist pages: the art in each artist folder (folder.jpg, artist.jpg, fanart.jpg and the like), biographies and

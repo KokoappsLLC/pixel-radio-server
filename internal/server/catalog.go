@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/potakhov/pixel-radio-server/internal/catalog"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/catalog"
 )
 
 // catalogData serves the catalog page's data (internal/catalog), gzipped when the client takes it and

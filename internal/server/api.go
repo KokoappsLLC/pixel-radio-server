@@ -14,10 +14,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/library"
-	"github.com/potakhov/pixel-radio-server/internal/radio"
-	"github.com/potakhov/pixel-radio-server/internal/store"
-	"github.com/potakhov/pixel-radio-server/internal/tags"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/library"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/radio"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/tags"
 )
 
 // ---------------------------------------------------------------- artists

@@ -1,10 +1,10 @@
 # Test, then build the music intake image (PowerShell, ffmpeg, TagLibSharp, the pipeline, the skill, the runner)
 # for amd64 and arm64. Claude Code is not in it: the container installs it on first start.
 #
-#   ghcr.io/potakhov/pixel-radio-intake:latest       the newest release (a v* tag)
-#   ghcr.io/potakhov/pixel-radio-intake:1.2.3, :1.2  each release
-#   ghcr.io/potakhov/pixel-radio-intake:edge         the newest build of main
-#   ghcr.io/potakhov/pixel-radio-intake:sha-<short>  every build
+#   ghcr.io/kokoappsllc/pixel-radio-intake:latest       the newest release (a v* tag)
+#   ghcr.io/kokoappsllc/pixel-radio-intake:1.2.3, :1.2  each release
+#   ghcr.io/kokoappsllc/pixel-radio-intake:edge         the newest build of main
+#   ghcr.io/kokoappsllc/pixel-radio-intake:sha-<short>  every build
 name: intake
 
 on:
@@ -70,7 +70,7 @@ jobs:
       - id: meta
         uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
         with:
-          images: ghcr.io/potakhov/pixel-radio-intake
+          images: ghcr.io/kokoappsllc/pixel-radio-intake
           tags: |
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}

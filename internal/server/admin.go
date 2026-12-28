@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/auth"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/auth"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 var userNameRE = regexp.MustCompile(`^[\p{L}\p{N}][\p{L}\p{N} ._-]{0,39}$`)

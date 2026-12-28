@@ -9,7 +9,7 @@
 # Lookups throw when a service fails, so the caller can keep a release it couldn't rank.
 
 # MusicBrainz asks every client to say who it is: MUSICBRAINZ_CONTACT (an email or URL), as for the analyzer.
-$script:PopUserAgent = "pixel-radio-intake/1.0 ( $(if ($env:MUSICBRAINZ_CONTACT) { $env:MUSICBRAINZ_CONTACT } else { 'https://github.com/potakhov/pixel-radio-server' }) )"
+$script:PopUserAgent = "pixel-radio-intake/1.0 ( $(if ($env:MUSICBRAINZ_CONTACT) { $env:MUSICBRAINZ_CONTACT } else { 'https://github.com/KokoappsLLC/pixel-radio-server' }) )"
 $script:MbLastCall = [datetime]::MinValue
 
 function Invoke-PopularityRequest {

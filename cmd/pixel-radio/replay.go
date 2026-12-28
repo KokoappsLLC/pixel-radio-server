@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/config"
-	"github.com/potakhov/pixel-radio-server/internal/radio"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/config"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/radio"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 type multiFlag []string

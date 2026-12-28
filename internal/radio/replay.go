@@ -7,7 +7,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // Replay judges weights against what a listener actually did. It walks a station's

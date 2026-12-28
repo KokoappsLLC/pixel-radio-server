@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/potakhov/pixel-radio-server/internal/auth"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/auth"
 )
 
 // Scans of the music folder. The analyzer does them; the server only says when. A scan is asked for every

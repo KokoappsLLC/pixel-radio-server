@@ -8,10 +8,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/potakhov/pixel-radio-server/internal/auth"
-	"github.com/potakhov/pixel-radio-server/internal/config"
-	"github.com/potakhov/pixel-radio-server/internal/radio"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/auth"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/config"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/radio"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // An app logs in with a device name, gets a bearer token instead of a cookie, and shows up on the account's

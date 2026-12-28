@@ -26,13 +26,13 @@ import (
 
 	"golang.org/x/term"
 
-	"github.com/potakhov/pixel-radio-server/internal/auth"
-	"github.com/potakhov/pixel-radio-server/internal/backup"
-	"github.com/potakhov/pixel-radio-server/internal/catalog"
-	"github.com/potakhov/pixel-radio-server/internal/config"
-	"github.com/potakhov/pixel-radio-server/internal/radio"
-	"github.com/potakhov/pixel-radio-server/internal/server"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/auth"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/backup"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/catalog"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/config"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/radio"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/server"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // version is set at build time with -ldflags "-X main.version=…".

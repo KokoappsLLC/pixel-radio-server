@@ -1,9 +1,9 @@
 # Test, then build the server image for amd64 and arm64 and publish it to GitHub Container Registry.
 #
-#   ghcr.io/potakhov/pixel-radio-server:latest       the newest release (a v* tag)
-#   ghcr.io/potakhov/pixel-radio-server:1.2.3, :1.2  each release
-#   ghcr.io/potakhov/pixel-radio-server:edge         the newest build of main
-#   ghcr.io/potakhov/pixel-radio-server:sha-<short>  every build, for pinning and rollback
+#   ghcr.io/kokoappsllc/pixel-radio-server:latest       the newest release (a v* tag)
+#   ghcr.io/kokoappsllc/pixel-radio-server:1.2.3, :1.2  each release
+#   ghcr.io/kokoappsllc/pixel-radio-server:edge         the newest build of main
+#   ghcr.io/kokoappsllc/pixel-radio-server:sha-<short>  every build, for pinning and rollback
 #
 # Pushes with the workflow's own GITHUB_TOKEN; no secrets to configure.
 name: image
@@ -65,7 +65,7 @@ jobs:
       - id: meta
         uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
         with:
-          images: ghcr.io/potakhov/pixel-radio-server
+          images: ghcr.io/kokoappsllc/pixel-radio-server
           tags: |
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}

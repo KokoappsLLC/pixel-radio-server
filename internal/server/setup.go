@@ -9,8 +9,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/potakhov/pixel-radio-server/internal/auth"
-	"github.com/potakhov/pixel-radio-server/internal/store"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/auth"
+	"github.com/KokoappsLLC/pixel-radio-server/internal/store"
 )
 
 // First-run setup: a server with no accounts shows "Create the first account" instead of the sign-in page. Whoever
