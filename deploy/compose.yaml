@@ -14,7 +14,7 @@ name: pixel-radio
 
 services:
   server:
-    image: ghcr.io/potakhov/pixel-radio-server:latest
+    image: ghcr.io/kokoappsllc/pixel-radio-server:latest
     container_name: pixel-radio
     restart: unless-stopped
     environment:
@@ -35,7 +35,7 @@ services:
       # - /path/to/backups:/backup
 
   analyzer:
-    image: ghcr.io/potakhov/pixel-radio-analyzer:latest
+    image: ghcr.io/kokoappsllc/pixel-radio-analyzer:latest
     container_name: pixel-radio-analyzer
     restart: unless-stopped
     depends_on: [server]
@@ -54,7 +54,7 @@ services:
       - ./worker:/worker:ro                     # the server's token (never its database)
 
   intake:
-    image: ghcr.io/potakhov/pixel-radio-intake:latest
+    image: ghcr.io/kokoappsllc/pixel-radio-intake:latest
     container_name: pixel-radio-intake
     profiles: [intake]                          # off unless started with --profile intake
     restart: unless-stopped
